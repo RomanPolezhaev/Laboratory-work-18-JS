@@ -1,0 +1,66 @@
+:root {
+  --accent: #fbbf24;
+  --dark: #111827;
+  --text: #374151;
+}
+body {
+  font:
+    1rem/1.5 "Inter",
+    sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+header {
+  background: var(--dark);
+  color: #fff;
+  width: 100%;
+  padding: 1.5rem 0;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+header span {
+  color: var(--accent);
+  font-weight: 800;
+}
+img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  margin: 2rem auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+.product-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+  max-width: 400px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+.price-tag {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #e11d48;
+  margin: 1rem 0;
+}
+button {
+  background: var(--dark);
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  width: 100%;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
